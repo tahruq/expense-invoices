@@ -1,0 +1,21 @@
+diff --git a/erpnext/accounts/doctype/pricing_rule/pricing_rule.py b/erpnext/accounts/doctype/pricing_rule/pricing_rule.py
+--- a/erpnext/accounts/doctype/pricing_rule/pricing_rule.py
++++ b/erpnext/accounts/doctype/pricing_rule/pricing_rule.py
+@@ -23,7 +23,8 @@
+ 		"Supplier Quotation",
+ 		"Purchase Order",
+ 		"Purchase Receipt",
+ 		"Purchase Invoice",
++		"Expense Invoice",
+ 		"Material Request",
+ 		# these two also extend a controller that calls the pricing engine: BOM through
+ 		# TransactionController, Request for Quotation through BuyingController
+@@ -974,7 +975,8 @@
+ 		"Supplier Quotation",
+ 		"Purchase Order",
+ 		"Purchase Receipt",
+ 		"Purchase Invoice",
++		"Expense Invoice",
+ 	):
+ 		pricing_ctx.transaction_type = "buying"
+ 	elif pricing_ctx.customer:
